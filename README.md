@@ -1,13 +1,13 @@
 <div align="center">
 
-<!-- Animated header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,45:334155,75:0F766E,100:2563EB&height=205&section=header&text=Nishchal%20Kumar&fontSize=46&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn&desc=AI%20%26%20ML%20%E2%80%A2%20Backend%20Engineering%20%E2%80%A2%20Software%20Development&descSize=14&descAlignY=58" alt="Nishchal Kumar animated banner"/>
+<!-- BLUE PROFILE BANNER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,50:1565C0,100:29B6F6&height=210&section=header&text=Nishchal%20Kumar&fontSize=48&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn&desc=AI%20%26%20ML%20%7C%20BACKEND%20DEVELOPMENT%20%7C%20SOFTWARE%20ENGINEERING&descSize=14&descAlignY=58" alt="Nishchal Kumar blue animated profile banner"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=19&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=850&lines=Building+useful+software+with+curiosity;Exploring+AI%2C+data%2C+and+backend+systems;From+ideas+to+working+applications;Learn.+Build.+Improve.+Repeat." alt="Animated introduction"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&duration=2600&pause=900&color=29B6F6&center=true&vCenter=true&width=850&lines=Hi%2C+I'm+Nishchal+Kumar+%F0%9F%91%8B;Building+AI-powered+applications;Exploring+Backend%2C+Data+%26+Automation;Learn.+Build.+Improve.+Repeat." alt="Animated blue typing introduction"/>
 
-<a href="https://github.com/nishchalkumar1"><img src="https://img.shields.io/badge/GitHub-nishchalkumar1-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://nishchalkumar.dev"><img src="https://img.shields.io/badge/Portfolio-Visit-475569?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-<img src="https://komarev.com/ghpvc/?username=nishchalkumar1&style=for-the-badge&color=0F766E&label=PROFILE+VIEWS" alt="Profile views"/>
+<a href="https://github.com/nishchalkumar1"><img src="https://img.shields.io/badge/GITHUB-nishchalkumar1-1565C0?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://nishchalkumar.dev"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT-1976D2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+<img src="https://komarev.com/ghpvc/?username=nishchalkumar1&style=for-the-badge&color=0288D1&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
 
@@ -15,17 +15,17 @@
 
 ## 👋 About Me
 
-I'm a Computer Science and Engineering undergraduate who enjoys turning ideas into practical software. My interests sit across **backend development, AI/ML, data-driven applications, and product engineering**.
+I'm a Computer Science and Engineering undergraduate who enjoys turning ideas into practical software. My interests span **backend development, AI/ML, data-driven applications, and product engineering**.
 
-I like understanding how things work behind the interface — from API design and database queries to model integration, automation, and testing. I learn best by building, experimenting, debugging, and improving real projects.
+I like understanding what happens behind the interface — from API design and database queries to model integration, automation, and software testing. I learn best by building, experimenting, debugging, and improving real projects.
 
-- **What I enjoy:** solving practical problems, building useful tools, exploring new technologies, and collaborating with other developers.
+- **What I enjoy:** solving practical problems, building useful tools, exploring technologies, and collaborating with developers.
 - **Areas I'm exploring:** backend systems, Generative AI, LLM applications, RAG pipelines, databases, and software quality.
-- **How I work:** start with the problem, break it into manageable pieces, build iteratively, test the result, and keep improving.
+- **How I work:** understand the problem, break it into manageable pieces, build iteratively, test, and improve.
 - **Outside code:** cricket, football, chess, strategy games, reading, and travelling.
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=16&duration=2800&pause=900&color=64748B&center=true&vCenter=true&width=760&lines=Curious+mind.+Practical+builder.;Good+software+comes+from+small%2C+thoughtful+iterations.;Always+learning%2C+always+building." alt="Animated about-me tagline"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=16&duration=2800&pause=900&color=42A5F5&center=true&vCenter=true&width=760&lines=Curious+mind.+Practical+builder.;Good+software+comes+from+thoughtful+iterations.;Always+learning%2C+always+building." alt="Animated about-me tagline"/>
 </div>
 
 ---
@@ -33,9 +33,7 @@ I like understanding how things work behind the interface — from API design an
 ## 💭 What Drives Me
 
 <div align="center">
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=1000&color=0F766E&center=true&vCenter=true&width=780&lines=%24+whoami+%E2%86%92+Curious+problem+solver;I+like+understanding+the+why+behind+the+how.;%24+my+approach+%E2%86%92+Learn+%2B+Build+%2B+Iterate;Small+steps.+Useful+software.+Continuous+growth.;%24+next_goal+%E2%86%92+Build+something+meaningful." alt="Animated What Drives Me terminal"/>
-
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=19&duration=2600&pause=900&color=1E88E5&center=true&vCenter=true&width=820&lines=%24+whoami+%E2%86%92+Curious+problem+solver;Understand+the+problem+before+choosing+the+tools.;%24+my+approach+%E2%86%92+Learn+%2B+Build+%2B+Iterate;Small+steps.+Useful+software.+Continuous+growth.;%24+next_goal+%E2%86%92+Build+something+meaningful." alt="Animated What Drives Me terminal"/>
 </div>
 
 <table>
@@ -68,7 +66,7 @@ I like understanding how things work behind the interface — from API design an
 <td align="center" width="33%" valign="top">
 <img src="https://img.icons8.com/fluency/96/server.png" width="64" alt="Backend and APIs"/>
 <h3>Backend & API Development</h3>
-<p>Designing application logic, REST APIs, authentication flows, integrations, and database-backed services.</p>
+<p>Building application logic, REST APIs, authentication flows, integrations, and database-backed services.</p>
 </td>
 <td align="center" width="33%" valign="top">
 <img src="https://img.icons8.com/fluency/96/artificial-intelligence.png" width="64" alt="AI and machine learning"/>
@@ -159,7 +157,7 @@ A chatbot project concept designed to help students access campus-related inform
 
 ## 🧰 Tech Stack & Tools
 
-*Technologies below include tools I've used, explored, or am interested in learning further. I'm continuously updating this list as I build.*
+*This is an editable technology map: it includes tools I've used, explored, or want to develop further experience with.*
 
 <div align="center">
 
@@ -167,19 +165,19 @@ A chatbot project concept designed to help students access campus-related inform
 <img src="https://skillicons.dev/icons?i=python,js,ts,java,html,css,bash" alt="Programming languages"/>
 
 ### Backend, APIs & Frameworks
-<img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,flask,django,react,nextjs,tailwind" alt="Backend and frontend tools"/>
+<img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,flask,django,react,nextjs,tailwind" alt="Backend and frontend technologies"/>
 <br/>
-<img src="https://img.shields.io/badge/REST%20APIs-0F766E?style=for-the-badge&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/API%20Integration-475569?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
+<img src="https://img.shields.io/badge/REST%20APIs-1565C0?style=for-the-badge&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/API%20Integration-1976D2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/JWT-0D47A1?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
 
 ### AI, Machine Learning & GenAI
 <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv" alt="Machine learning tools"/>
 <br/>
-<img src="https://img.shields.io/badge/Generative%20AI-7C3AED?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LLMs-4F46E5?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/RAG-0F766E?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/MCP-334155?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Generative%20AI-1565C0?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LLMs-1976D2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RAG-0288D1?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/MCP-0D47A1?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
 <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
 <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
@@ -198,7 +196,7 @@ A chatbot project concept designed to help students access campus-related inform
 <img src="https://skillicons.dev/icons?i=pytest,selenium,githubactions,postman" alt="Testing and automation tools"/>
 <br/>
 <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white"/>
-<img src="https://img.shields.io/badge/API%20Testing-0F766E?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/API%20Testing-1565C0?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/UiPath-FA4616?style=for-the-badge&logo=uipath&logoColor=white"/>
 
 ### UI / UX, Visualization & Design
@@ -208,7 +206,7 @@ A chatbot project concept designed to help students access campus-related inform
 <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white"/>
 <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white"/>
 
-### Developer Tools & Platforms
+### Developer Tools
 <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,arduino,vercel" alt="Developer tools"/>
 
 </div>
@@ -221,23 +219,23 @@ A chatbot project concept designed to help students access campus-related inform
 <tr>
 <td align="center" width="25%">
 <h2>🥇</h2>
-<strong>Hackathon Winner</strong>
-<br/><sub>UiPath Hack-A-Bot</sub>
+<strong>Hackathon Winner</strong><br/>
+<sub>UiPath Hack-A-Bot</sub>
 </td>
 <td align="center" width="25%">
 <h2>🔟</h2>
-<strong>Top 10</strong>
-<br/><sub>Smart India Hackathon 2025</sub>
+<strong>Top 10</strong><br/>
+<sub>Smart India Hackathon 2025</sub>
 </td>
 <td align="center" width="25%">
 <h2>🥈</h2>
-<strong>2nd Prize</strong>
-<br/><sub>Srijan Projects, Innoskill</sub>
+<strong>2nd Prize</strong><br/>
+<sub>Srijan Projects, Innoskill</sub>
 </td>
 <td align="center" width="25%">
 <h2>🚀</h2>
-<strong>Finalist</strong>
-<br/><sub>Mumbai Hacks 2025</sub>
+<strong>Finalist</strong><br/>
+<sub>Mumbai Hacks 2025</sub>
 </td>
 </tr>
 </table>
@@ -250,45 +248,27 @@ A chatbot project concept designed to help students access campus-related inform
 
 ## 🧭 Experience Timeline
 
-<div align="center">
-<table>
-<tr>
-<td align="center" width="22%"><strong>Jun – Jul 2025</strong></td>
-<td width="5%" align="center">●</td>
-<td><strong>Python Programming Intern · YHills Edutech</strong><br/><sub>Python programming and hands-on development.</sub></td>
-</tr>
-<tr>
-<td align="center"><strong>2025</strong></td>
-<td align="center">●</td>
-<td><strong>Back-End AI Engineering Intern · FlyRank AI</strong><br/><sub>API integration, instruction design, RAG workflows, and AI operations.</sub></td>
-</tr>
-<tr>
-<td align="center"><strong>Feb 2026 – Present</strong></td>
-<td align="center">●</td>
-<td><strong>Project Associate · Centre for Health Innovations</strong><br/><sub>Contributing to the AirMitra IoT wearable project.</sub></td>
-</tr>
-<tr>
-<td align="center"><strong>2026</strong></td>
-<td align="center">●</td>
-<td><strong>Research presentation · ReadSetu</strong><br/><sub>Research work presented at ICASS 2026.</sub></td>
-</tr>
-</table>
-</div>
+| Period | Experience |
+|---|---|
+| Jun – Jul 2025 | **Python Programming Intern** · YHills Edutech |
+| 2025 | **Back-End AI Engineering Intern** · FlyRank AI — API integration, instruction design, RAG workflows, and AI operations |
+| Feb 2026 – Present | **Project Associate** · Centre for Health Innovations — AirMitra IoT wearable project |
+| 2026 | **Research presentation** · ReadSetu at ICASS 2026 |
 
 ---
 
-## 📊 GitHub Activity
+## 📈 GitHub Activity
 
 <div align="center">
 
-<!-- The top-languages card and streak card use separate services. The commit-summary card is intentionally omitted because the public stats endpoint can fail while fetching total commits. -->
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nishchalkumar1&layout=compact&langs_count=8&hide_border=true&theme=transparent&title_color=334155&text_color=64748B" alt="Most used programming languages"/>
+<!-- The commit-summary card is intentionally omitted: its public endpoint previously failed to fetch total commits. -->
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nishchalkumar1&layout=compact&langs_count=8&hide_border=true&theme=transparent&title_color=1565C0&text_color=475569" alt="Most used programming languages"/>
 
-<img height="165" src="https://streak-stats.demolab.com?user=nishchalkumar1&hide_border=true&theme=default&ring=0F766E&fire=0F766E&currStreakLabel=334155&sideLabels=475569&dates=64748B" alt="GitHub contribution streak"/>
+<img height="165" src="https://streak-stats.demolab.com?user=nishchalkumar1&hide_border=true&theme=default&ring=1565C0&fire=0288D1&currStreakLabel=0D47A1&sideLabels=475569&dates=64748B" alt="GitHub contribution streak"/>
 
 </div>
 
-### Contribution Snake
+### 🐍 Contribution Snake
 
 <div align="center">
   <picture>
@@ -303,7 +283,7 @@ A chatbot project concept designed to help students access campus-related inform
 ## 🌱 Currently Exploring
 
 <div align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=17&duration=2600&pause=900&color=0F766E&center=true&vCenter=true&width=760&lines=Designing+cleaner+REST+APIs;Exploring+LLMs%2C+RAG%2C+and+MCP;Learning+automated+testing+workflows;Improving+database+and+system+design;Building+better+end-to-end+applications" alt="Animated current learning focus"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=17&duration=2600&pause=900&color=1E88E5&center=true&vCenter=true&width=760&lines=Designing+cleaner+REST+APIs;Exploring+LLMs%2C+RAG%2C+and+MCP;Learning+automated+testing+workflows;Improving+database+and+system+design;Building+better+end-to-end+applications" alt="Animated current learning focus"/>
 </div>
 
 ---
@@ -312,17 +292,16 @@ A chatbot project concept designed to help students access campus-related inform
 
 <div align="center">
 
-<a href="https://github.com/nishchalkumar1"><img src="https://img.shields.io/badge/GitHub-Follow-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://nishchalkumar.dev"><img src="https://img.shields.io/badge/Portfolio-Explore-475569?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+<a href="https://github.com/nishchalkumar1"><img src="https://img.shields.io/badge/GitHub-Follow-1565C0?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://nishchalkumar.dev"><img src="https://img.shields.io/badge/Portfolio-Explore-1976D2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
 
 <!-- Add your verified LinkedIn and email links here when ready. -->
 
 <br/>
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1000&color=64748B&center=true&vCenter=true&width=700&lines=Thanks+for+visiting+my+profile!;Let's+learn%2C+build%2C+and+make+things+better." alt="Animated closing message"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1000&color=42A5F5&center=true&vCenter=true&width=700&lines=Thanks+for+visiting+my+profile!;Let's+learn%2C+build%2C+and+make+things+better." alt="Animated closing message"/>
 
 </div>
 
 <div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,45:334155,100:0F766E&height=110&section=footer&animation=fadeIn" alt="Animated footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,50:1565C0,100:29B6F6&height=115&section=footer&animation=fadeIn" alt="Blue animated footer"/>
 </div>
