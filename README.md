@@ -1,9 +1,9 @@
 <div align="center">
 
-<!-- BLUE PROFILE BANNER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,50:1565C0,100:29B6F6&height=210&section=header&text=Nishchal%20Kumar&fontSize=48&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn&desc=AI%20%26%20ML%20%7C%20BACKEND%20DEVELOPMENT%20%7C%20SOFTWARE%20ENGINEERING&descSize=14&descAlignY=58" alt="Nishchal Kumar blue animated profile banner"/>
+<!-- Self-hosted blue banner: keep assets/profile-banner.svg in the repository -->
+<img width="100%" src="./assets/profile-banner.svg" alt="Nishchal Kumar blue profile banner"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&duration=2600&pause=900&color=29B6F6&center=true&vCenter=true&width=850&lines=Hi%2C+I'm+Nishchal+Kumar+%F0%9F%91%8B;Building+AI-powered+applications;Exploring+Backend%2C+Data+%26+Automation;Learn.+Build.+Improve.+Repeat." alt="Animated blue typing introduction"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=850&lines=Hi%2C+I%27m+Nishchal+Kumar+%F0%9F%91%8B;Building+AI-powered+applications;Exploring+Backend%2C+Data+%26+Automation;Learn.+Build.+Improve.+Repeat." alt="Animated blue typing introduction"/>
 
 <a href="https://github.com/nishchalkumar1"><img src="https://img.shields.io/badge/GITHUB-nishchalkumar1-1565C0?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 <a href="https://nishchalkumar.dev"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT-1976D2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
@@ -215,6 +215,10 @@ A chatbot project concept designed to help students access campus-related inform
 
 ## 🏅 Achievements & Recognition
 
+<div align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=nishchalkumar1&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" alt="GitHub profile trophies"/>
+</div>
+
 <table>
 <tr>
 <td align="center" width="25%">
@@ -257,27 +261,19 @@ A chatbot project concept designed to help students access campus-related inform
 
 ---
 
-## 📈 GitHub Activity
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<!-- The commit-summary card is intentionally omitted: its public endpoint previously failed to fetch total commits. -->
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nishchalkumar1&layout=compact&langs_count=8&hide_border=true&theme=transparent&title_color=1565C0&text_color=475569" alt="Most used programming languages"/>
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=nishchalkumar1&show_icons=true&hide=contribs&include_all_commits=false&count_private=false&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=58A6FF&icon_color=1F6FEB&text_color=C9D1D9" alt="GitHub profile statistics"/>
 
-<img height="165" src="https://streak-stats.demolab.com?user=nishchalkumar1&hide_border=true&theme=default&ring=1565C0&fire=0288D1&currStreakLabel=0D47A1&sideLabels=475569&dates=64748B" alt="GitHub contribution streak"/>
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nishchalkumar1&layout=compact&langs_count=8&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Most used programming languages"/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=nishchalkumar1&hide_border=true&theme=tokyonight&background=0D1117&ring=58A6FF&fire=1F6FEB&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak"/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=nishchalkumar1&bg_color=0D1117&color=58A6FF&line=1F6FEB&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution activity graph"/>
 
 </div>
-
-### 🐍 Contribution Snake
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nishchalkumar1/nishchalkumar1/output/github-contribution-grid-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nishchalkumar1/nishchalkumar1/output/github-contribution-grid-snake.svg"/>
-    <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/nishchalkumar1/nishchalkumar1/output/github-contribution-grid-snake.svg"/>
-  </picture>
-</div>
-
 ---
 
 ## 🌱 Currently Exploring
@@ -303,5 +299,5 @@ A chatbot project concept designed to help students access campus-related inform
 </div>
 
 <div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,50:1565C0,100:29B6F6&height=115&section=footer&animation=fadeIn" alt="Blue animated footer"/>
+<img width="100%" src="./assets/footer-wave.svg" alt="Blue profile footer"/>
 </div>
