@@ -5,7 +5,7 @@
 
 <!-- Animated blue waving welcome banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,50:1565C0,100:29B6F6&height=200&section=header&text=Welcome%20to%20my%20digital%20space.&fontSize=40&fontColor=FFFFFF&fontAlignY=35&animation=fadeIn" width="100%" alt="Welcome to my digital space. - animated blue banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,50:1565C0,100:29B6F6&height=200&section=header&text=Welcome%20to%20my%20digital%20space.&fontSize=40&fontColor=FFFFFF&fontAlignY=35&animation=fadeIn" width="100%" alt="Welcome to my digital space. - animated blue banner"/>
 </div>
 
 <div align="center">
