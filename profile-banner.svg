@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-labelledby="title desc">
+  <title id="title">Nishchal Kumar</title>
+  <desc id="desc">Blue gradient profile banner for Nishchal Kumar</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D47A1"/>
+      <stop offset="52%" stop-color="#1565C0"/>
+      <stop offset="100%" stop-color="#29B6F6"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#B3E5FC" stop-opacity=".45"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="220" rx="12" fill="url(#bg)"/>
+  <circle cx="1030" cy="28" r="120" fill="#FFFFFF" opacity=".07"/>
+  <circle cx="1110" cy="170" r="175" fill="#FFFFFF" opacity=".06"/>
+  <circle cx="140" cy="205" r="135" fill="#001B44" opacity=".13"/>
+  <path d="M0 166 C180 112 280 226 470 166 S780 115 960 164 S1100 204 1200 145 L1200 220 L0 220Z" fill="#062B65" opacity=".25"/>
+  <path d="M0 184 C180 138 310 225 490 182 S810 130 1000 180 S1120 202 1200 170 L1200 220 L0 220Z" fill="url(#glow)" opacity=".35"/>
+  <text x="600" y="91" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="1">Nishchal Kumar</text>
+  <text x="600" y="132" text-anchor="middle" fill="#E3F2FD" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="500" letter-spacing="2">AI &amp; ML  •  BACKEND DEVELOPMENT  •  SOFTWARE ENGINEERING</text>
+  <path d="M455 157 H745" stroke="#BBDEFB" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+</svg>
