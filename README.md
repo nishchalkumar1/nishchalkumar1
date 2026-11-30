@@ -1,14 +1,17 @@
+<!-- Animated typing intro -->
 <div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=850&lines=Hi%2C+I%27m+Nishchal+Kumar+%F0%9F%91%8B;Building+AI-powered+applications;Exploring+Backend%2C+Data+%26+Automation;Learn.+Build.+Improve.+Repeat." alt="Animated blue typing introduction"/>
+</div>
 
-<!-- Self-hosted blue banner: keep assets/profile-banner.svg in the repository -->
-<img width="100%" src="./profile-banner.svg" alt="Nishchal Kumar blue profile banner"/>
+<!-- Animated blue waving welcome banner -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,50:1565C0,100:29B6F6&height=200&section=header&text=Welcome%20to%20my%20Digital%20Space&fontSize=40&fontColor=FFFFFF&fontAlignY=35&animation=fadeIn" width="100%" alt="Welcome to my Digital Space - animated blue banner"/>
+</div>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=850&lines=Hi%2C+I%27m+Nishchal+Kumar+%F0%9F%91%8B;Building+AI-powered+applications;Exploring+Backend%2C+Data+%26+Automation;Learn.+Build.+Improve.+Repeat." alt="Animated blue typing introduction"/>
-
-<a href="https://github.com/nishchalkumar1"><img src="https://img.shields.io/badge/GITHUB-nishchalkumar1-1565C0?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://nishchalkumar.dev"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT-1976D2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-<img src="https://komarev.com/ghpvc/?username=nishchalkumar1&style=for-the-badge&color=0288D1&label=PROFILE+VIEWS" alt="Profile views"/>
-
+<div align="center">
+  <a href="https://github.com/nishchalkumar1"><img src="https://img.shields.io/badge/GITHUB-nishchalkumar1-1565C0?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://nishchalkumar.dev"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT-1976D2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <img src="https://komarev.com/ghpvc/?username=nishchalkumar1&style=for-the-badge&color=0288D1&label=PROFILE+VIEWS" alt="Profile views"/>
 </div>
 
 ---
@@ -298,6 +301,7 @@ A chatbot project concept designed to help students access campus-related inform
 
 </div>
 
+<!-- Matching animated blue waving footer -->
 <div align="center">
-<img width="100%" src="./footer-wave.svg" alt="Blue profile footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,50:1565C0,100:29B6F6&height=120&section=footer&animation=fadeIn" width="100%" alt="Animated blue footer wave"/>
 </div>
