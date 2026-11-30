@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Self-hosted blue banner: keep assets/profile-banner.svg in the repository -->
-<img width="100%" src="./assets/profile-banner.svg" alt="Nishchal Kumar blue profile banner"/>
+<img width="100%" src="./profile-banner.svg" alt="Nishchal Kumar blue profile banner"/>
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=850&lines=Hi%2C+I%27m+Nishchal+Kumar+%F0%9F%91%8B;Building+AI-powered+applications;Exploring+Backend%2C+Data+%26+Automation;Learn.+Build.+Improve.+Repeat." alt="Animated blue typing introduction"/>
 
@@ -299,5 +299,5 @@ A chatbot project concept designed to help students access campus-related inform
 </div>
 
 <div align="center">
-<img width="100%" src="./assets/footer-wave.svg" alt="Blue profile footer"/>
+<img width="100%" src="./footer-wave.svg" alt="Blue profile footer"/>
 </div>
