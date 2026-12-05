@@ -18,14 +18,13 @@
 
 ## About Me
 
-I'm a Computer Science and Engineering undergraduate who enjoys turning ideas into practical software. My interests span **backend development, AI/ML, data-driven applications, and product engineering**.
+Interfaces get the attention, but the real magic happens behind them. That's where I work.
 
-I like understanding what happens behind the interface from API design and database queries to model integration, automation, and software testing. I learn best by building, experimenting, debugging, and improving real projects.
+I'm a Computer Science and Engineering undergraduate passionate about building practical software at the intersection of Backend Engineering, Artificial Intelligence, and Data-Driven Technologies. I enjoy taking ideas from concept to implementation, developing applications that are not just technically sound but genuinely useful.
 
-- **What I enjoy:** solving practical problems, building useful tools, exploring technologies, and collaborating with developers.
-- **Areas I'm exploring:** backend systems, Generative AI, LLM applications, RAG pipelines, databases, and software quality.
-- **How I work:** understand the problem, break it into manageable pieces, build iteratively, test, and improve.
-- **Outside code:** cricket, football, chess, strategy games, reading, and travelling.
+From engineering backend services and REST APIs to integrating AI models, building intelligent applications, and working with databases, I love exploring how different technologies come together to solve meaningful challenges. My approach is rooted in understanding problems, building thoughtfully, experimenting with new ideas, and continuously improving through hands-on experience.
+
+I'm particularly interested in Backend Development, AI/ML, Generative AI, LLM-powered Applications, RAG Systems, Database Engineering, and Cloud Technologies. I believe great engineering is not about how many technologies you know, but how effectively you use them to build something that matters.
 
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=16&duration=2800&pause=900&color=42A5F5&center=true&vCenter=true&width=760&lines=Curious+mind.+Practical+builder.;Good+software+comes+from+thoughtful+iterations.;Always+learning%2C+always+building." alt="Animated about-me tagline"/>
