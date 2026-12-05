@@ -5,7 +5,7 @@
 
 <!-- Animated blue waving welcome banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,50:1565C0,100:29B6F6&height=200&section=header&text=Welcome%20to%20my%20Digital%20Space&fontSize=40&fontColor=FFFFFF&fontAlignY=35&animation=fadeIn" width="100%" alt="Welcome to my Digital Space - animated blue banner"/> exact font style
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,50:1565C0,100:29B6F6&height=200&section=header&text=Welcome%20to%20my%20Digital%20Space&fontSize=40&fontColor=FFFFFF&fontAlignY=35&animation=fadeIn" width="100%" alt="Welcome to my Digital Space - animated blue banner"/> 
 </div>
 
 <div align="center">
@@ -16,11 +16,11 @@
 
 ---
 
-## 👋 About Me
+## About Me
 
 I'm a Computer Science and Engineering undergraduate who enjoys turning ideas into practical software. My interests span **backend development, AI/ML, data-driven applications, and product engineering**.
 
-I like understanding what happens behind the interface — from API design and database queries to model integration, automation, and software testing. I learn best by building, experimenting, debugging, and improving real projects.
+I like understanding what happens behind the interface from API design and database queries to model integration, automation, and software testing. I learn best by building, experimenting, debugging, and improving real projects.
 
 - **What I enjoy:** solving practical problems, building useful tools, exploring technologies, and collaborating with developers.
 - **Areas I'm exploring:** backend systems, Generative AI, LLM applications, RAG pipelines, databases, and software quality.
@@ -33,7 +33,7 @@ I like understanding what happens behind the interface — from API design and d
 
 ---
 
-## 💭 What Drives Me
+## What Drives Me
 
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=19&duration=2600&pause=900&color=1E88E5&center=true&vCenter=true&width=820&lines=%24+whoami+%E2%86%92+Curious+problem+solver;Understand+the+problem+before+choosing+the+tools.;%24+my+approach+%E2%86%92+Learn+%2B+Build+%2B+Iterate;Small+steps.+Useful+software.+Continuous+growth.;%24+next_goal+%E2%86%92+Build+something+meaningful." alt="Animated What Drives Me terminal"/>
@@ -62,7 +62,7 @@ I like understanding what happens behind the interface — from API design and d
 
 ---
 
-## 🎯 What I Do
+## What I Do
 
 <table>
 <tr>
@@ -103,13 +103,13 @@ I like understanding what happens behind the interface — from API design and d
 
 ---
 
-## 🚀 Selected Projects
+## Selected Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🌊 Neel Drishti
+### Neel Drishti
 **AI-powered oceanographic data exploration**
 
 An AI-assisted platform for exploring ARGO float data through ingestion and processing pipelines, retrieval workflows, conversational querying, and interactive visualizations.
@@ -121,7 +121,7 @@ An AI-assisted platform for exploring ARGO float data through ingestion and proc
 </td>
 <td width="50%" valign="top">
 
-### 📚 ReadSetu
+### ReadSetu
 **Hybrid book recommendation system**
 
 Combines content-based TF-IDF techniques and collaborative filtering, with LLM-based capabilities to support book discovery.
@@ -135,7 +135,7 @@ Combines content-based TF-IDF techniques and collaborative filtering, with LLM-b
 <tr>
 <td width="50%" valign="top">
 
-### 🌫️ AirMitra
+### AirMitra
 **IoT wearable air-quality monitoring**
 
 A wearable monitoring project using environmental sensors and a microcontroller to monitor air-quality conditions and share readings through a connected platform.
@@ -145,7 +145,7 @@ A wearable monitoring project using environmental sensors and a microcontroller 
 </td>
 <td width="50%" valign="top">
 
-### 🧠 Smart Campus Assistant
+### Smart Campus Assistant
 **Conversational campus support**
 
 A chatbot project concept designed to help students access campus-related information through a conversational interface.
@@ -158,7 +158,7 @@ A chatbot project concept designed to help students access campus-related inform
 
 ---
 
-## 🧰 Tech Stack & Tools
+## Tech Stack & Tools
 
 *This is an editable technology map: it includes tools I've used, explored, or want to develop further experience with.*
 
@@ -216,55 +216,7 @@ A chatbot project concept designed to help students access campus-related inform
 
 ---
 
-## 🏅 Achievements & Recognition
-
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=nishchalkumar1&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" alt="GitHub profile trophies"/>
-</div>
-
-<table>
-<tr>
-<td align="center" width="25%">
-<h2>🥇</h2>
-<strong>Hackathon Winner</strong><br/>
-<sub>UiPath Hack-A-Bot</sub>
-</td>
-<td align="center" width="25%">
-<h2>🔟</h2>
-<strong>Top 10</strong><br/>
-<sub>Smart India Hackathon 2025</sub>
-</td>
-<td align="center" width="25%">
-<h2>🥈</h2>
-<strong>2nd Prize</strong><br/>
-<sub>Srijan Projects, Innoskill</sub>
-</td>
-<td align="center" width="25%">
-<h2>🚀</h2>
-<strong>Finalist</strong><br/>
-<sub>Mumbai Hacks 2025</sub>
-</td>
-</tr>
-</table>
-
-- **Hacktoberfest 2025:** 11 accepted pull requests.
-- **Google Cloud Arcade Facilitator Program:** Ultimate Milestone completion.
-- **Research:** ReadSetu research work presented at ICASS 2026.
-
----
-
-## 🧭 Experience Timeline
-
-| Period | Experience |
-|---|---|
-| Jun – Jul 2025 | **Python Programming Intern** · YHills Edutech |
-| 2025 | **Back-End AI Engineering Intern** · FlyRank AI — API integration, instruction design, RAG workflows, and AI operations |
-| Feb 2026 – Present | **Project Associate** · Centre for Health Innovations — AirMitra IoT wearable project |
-| 2026 | **Research presentation** · ReadSetu at ICASS 2026 |
-
----
-
-## 📊 GitHub Analytics
+## GitHub Analytics
 
 <div align="center">
 
@@ -279,7 +231,7 @@ A chatbot project concept designed to help students access campus-related inform
 </div>
 ---
 
-## 🌱 Currently Exploring
+## Currently Exploring
 
 <div align="center">
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=17&duration=2600&pause=900&color=1E88E5&center=true&vCenter=true&width=760&lines=Designing+cleaner+REST+APIs;Exploring+LLMs%2C+RAG%2C+and+MCP;Learning+automated+testing+workflows;Improving+database+and+system+design;Building+better+end-to-end+applications" alt="Animated current learning focus"/>
@@ -287,7 +239,7 @@ A chatbot project concept designed to help students access campus-related inform
 
 ---
 
-## 🤝 Connect
+## Connect
 
 <div align="center">
 
