@@ -66,7 +66,7 @@ I'm particularly interested in Backend Development, AI/ML, Generative AI, LLM-po
 <table>
 <tr>
 <td align="center" width="33%" valign="top">
-<img src="assets/icons/coding_10971780.gif" width="64" alt="Backend and APIs"/>
+<img src="assets/icons/file-transfer_9872470.gif" width="64" alt="Backend and APIs"/>
 <h3>Backend & API Development</h3>
 <p>Building application logic, REST APIs, authentication flows, integrations, and database-backed services.</p>
 </td>
@@ -93,7 +93,7 @@ I'm particularly interested in Backend Development, AI/ML, Generative AI, LLM-po
 <p>Building responsive interfaces and exploring usability, layout, component design, and user-focused experiences.</p>
 </td>
 <td align="center" width="33%" valign="top">
-<img src="assets/icons/file-transfer_9872470.gif" width="64" alt="Automation workflows"/>
+<img src="assets/icons/coding_10971780.gif" width="64" alt="Automation workflows"/>
 <h3>Automation & Workflows</h3>
 <p>Connecting tools and services, streamlining repetitive tasks, and designing practical end-to-end workflows.</p>
 </td>
