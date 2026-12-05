@@ -220,11 +220,15 @@ A chatbot project concept designed to help students access campus-related inform
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=nishchalkumar1&show_icons=true&hide=contribs&include_all_commits=false&count_private=false&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=58A6FF&icon_color=1F6FEB&text_color=C9D1D9" alt="GitHub profile statistics"/>
+<img height="175"
+src="https://github-stats-extended.vercel.app/api?username=nishchalkumar1&show_icons=true&hide=contribs&include_all_commits=false&count_private=false&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=58A6FF&icon_color=1F6FEB&text_color=C9D1D9"
+alt="GitHub profile statistics"/>
 
 <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nishchalkumar1&layout=compact&langs_count=8&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Most used programming languages"/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=nishchalkumar1&hide_border=true&theme=tokyonight&background=0D1117&ring=58A6FF&fire=1F6FEB&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak"/>
+<img width="100%"
+src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=nishchalkumar1&bg_color=0D1117&color=58A6FF&line=1F6FEB&point=FFFFFF&area=true&hide_border=true"
+alt="GitHub contribution activity graph"/>
 
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=nishchalkumar1&bg_color=0D1117&color=58A6FF&line=1F6FEB&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution activity graph"/>
 
