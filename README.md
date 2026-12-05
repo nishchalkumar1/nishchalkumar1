@@ -66,34 +66,34 @@ I'm particularly interested in Backend Development, AI/ML, Generative AI, LLM-po
 <table>
 <tr>
 <td align="center" width="33%" valign="top">
-<img src="https://img.icons8.com/fluency/96/server.png" width="64" alt="Backend and APIs"/>
+<img src="assets/icons/coding_10971780.gif" width="64" alt="Backend and APIs"/>
 <h3>Backend & API Development</h3>
 <p>Building application logic, REST APIs, authentication flows, integrations, and database-backed services.</p>
 </td>
 <td align="center" width="33%" valign="top">
-<img src="https://img.icons8.com/fluency/96/artificial-intelligence.png" width="64" alt="AI and machine learning"/>
+<img src="assets/icons/robot_9066219.gif" width="64" alt="AI and machine learning"/>
 <h3>AI / ML & Generative AI</h3>
 <p>Exploring machine learning, LLM applications, prompt design, embeddings, RAG, and intelligent assistants.</p>
 </td>
 <td align="center" width="33%" valign="top">
-<img src="https://img.icons8.com/fluency/96/electronics.png" width="64" alt="IoT and embedded systems"/>
+<img src="assets/icons/wifi-global_15594430.gif" width="64" alt="IoT and embedded systems"/>
 <h3>IoT & Embedded Systems</h3>
 <p>Connecting sensors, microcontrollers, and cloud platforms to collect and communicate real-world data.</p>
 </td>
 </tr>
 <tr>
 <td align="center" width="33%" valign="top">
-<img src="https://img.icons8.com/fluency/96/test-tube.png" width="64" alt="Software testing"/>
+<img src="assets/icons/form_17626900.gif" width="64" alt="Software testing"/>
 <h3>Software Testing & QA</h3>
 <p>Learning test design, API validation, debugging, automation, and practices that improve software reliability.</p>
 </td>
 <td align="center" width="33%" valign="top">
-<img src="https://img.icons8.com/fluency/96/web-design.png" width="64" alt="UI UX and frontend"/>
+<img src="assets/icons/layout_14447663.gif" width="64" alt="UI UX and frontend"/>
 <h3>UI / UX & Frontend</h3>
 <p>Building responsive interfaces and exploring usability, layout, component design, and user-focused experiences.</p>
 </td>
 <td align="center" width="33%" valign="top">
-<img src="https://img.icons8.com/fluency/96/workflow.png" width="64" alt="Automation workflows"/>
+<img src="assets/icons/file-transfer_9872470.gif" width="64" alt="Automation workflows"/>
 <h3>Automation & Workflows</h3>
 <p>Connecting tools and services, streamlining repetitive tasks, and designing practical end-to-end workflows.</p>
 </td>
